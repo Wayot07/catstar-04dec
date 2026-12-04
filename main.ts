@@ -15,7 +15,6 @@ const EXPECTED_BYTE_LENGTH = 112;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
-writeFileSync("entry.txt", ENTRY, "utf8");
 
 // Self-verification: read the file back and assert it is exactly the entry.
 const bytes = readFileSync("/output/entry.txt");
